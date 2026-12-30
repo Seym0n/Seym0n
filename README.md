@@ -6,7 +6,7 @@ software & ai engineer · m.sc. computer science
 i build web tools and ai apps.
 
 - m.sc. computer science @ uoc (2024–2026)
-- built <a href="https://github.com/seym0n/tiktok-mcp">tiktok mcp</a> at **tikneuron**
+- built **tikneuron**
 - **openllm**, an android ai chat client
 - co-author of several publications
 
